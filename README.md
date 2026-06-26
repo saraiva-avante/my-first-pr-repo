@@ -1,6 +1,6 @@
 # My First PR Project
 
-This is a test project to learn how to crete a pull request on GitHub.
+This is a test project to learn how to create a pull request on GitHub.
 
 ## Features
 - Simple setup
