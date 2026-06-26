@@ -1,0 +1,12 @@
+{
+  "name": "my-first-pr-repo",
+  "version": "1.0.0",
+  "description": "A test project for learning PRs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["test", "learning"],
+  "author": "Saraiva",
+  "license": "MIT"
+}
